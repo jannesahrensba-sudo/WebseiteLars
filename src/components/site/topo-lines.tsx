@@ -41,7 +41,7 @@ export function TopoLines({
       preserveAspectRatio="xMidYMid slice"
       className={cn("pointer-events-none", className)}
     >
-      <g fill="none" stroke="var(--primary)" strokeWidth="1">
+      <g fill="none" strokeWidth="1" className="stroke-primary">
         {hills.flatMap((h, hi) =>
           Array.from({ length: h.rings }, (_, i) => (
             <path

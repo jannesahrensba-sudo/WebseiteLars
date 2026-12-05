@@ -81,6 +81,20 @@ Validierung serverseitig mit Zod, Spam-Schutz per Honeypot-Feld.
 Ohne SMTP-Konfiguration läuft das Formular im **Demo-Modus**: Anfragen werden
 geprüft, im Server-Log ausgegeben und dem Nutzer wird ein Demo-Hinweis angezeigt.
 
+## Mockup als einzelne HTML-Datei (zum Verschicken)
+
+`mockup/Lars-Ahrens-Website-Mockup.html` ist eine eigenständige Datei mit
+allen Seiten: per Doppelklick im Browser öffnen, keine Installation, kein
+Internet nötig. Navigation, Menüs, Reiter, FAQ, Filter und Formular
+funktionieren; das Formular verschickt in dieser Datei nichts.
+
+Neu erzeugen nach Änderungen (benötigt Playwright mit Chromium):
+
+```bash
+npm run build && PORT=3100 npm run start
+npm run mockup:html            # in einem zweiten Terminal
+```
+
 ## Offene Punkte vor dem Livegang
 
 - [ ] Logo, Fotos und echte Angebote einpflegen

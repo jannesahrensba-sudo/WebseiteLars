@@ -15,7 +15,7 @@ export function QuotePanel({ className }: { className?: string }) {
     <div className={cn("grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_340px]", className)}>
       <div
         id="formular"
-        className="scroll-mt-24 rounded-2xl border bg-card p-6 shadow-sm sm:p-8 lg:p-10"
+        className="scroll-mt-24 rounded-2xl border bg-card p-6 shadow-sm sm:p-8 lg:self-start lg:p-10"
       >
         <Suspense fallback={<QuoteForm />}>
           <QuoteFormFromParams />

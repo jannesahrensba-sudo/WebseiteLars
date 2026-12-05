@@ -403,7 +403,7 @@ function SuccessPanel({ state, onReset }: { state: QuoteState; onReset: () => vo
         ) : null}
       </div>
       <div className="flex flex-wrap gap-3">
-        <Button variant="outline" onClick={onReset}>
+        <Button variant="outline" onClick={onReset} data-action="reset">
           Weitere Anfrage stellen
         </Button>
         <Button asChild variant="ghost">

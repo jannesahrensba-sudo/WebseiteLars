@@ -33,6 +33,7 @@ export function OfferCard({ offer, className }: { offer: Offer; className?: stri
 
   return (
     <article
+      data-category={offer.category}
       className={cn(
         "group flex flex-col overflow-hidden rounded-xl border bg-card transition-colors hover:border-primary/30",
         sold && "opacity-60",

@@ -34,6 +34,7 @@ export function OffersBrowser({ offers }: { offers: Offer[] }) {
             key={f.value}
             type="button"
             role="tab"
+            data-filter={f.value}
             aria-selected={filter === f.value}
             onClick={() => setFilter(f.value)}
             className={cn(
